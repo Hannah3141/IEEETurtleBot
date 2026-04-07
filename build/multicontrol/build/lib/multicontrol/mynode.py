@@ -57,7 +57,6 @@ class TurtNode(Node):
         self.qos = QoSProfile(depth=10)
         self.pub = self.create_publisher(Twist, "cmd_vel", self.qos)
 
-        
         self.target_linear_velocity = 0.0
         self.target_angular_velocity = 0.0
         self.control_linear_velocity = 0.0
@@ -74,10 +73,11 @@ class TurtNode(Node):
             twist.linear.x = linear
             twist.linear.y = 0.0
             twist.linear.z = 0.0
-            
+
             twist.angular.x = 0.0
             twist.angular.y = 0.0
             twist.angular.z = angular
+            print("twist: ", twist)
             self.pub.publish(twist)
 
     def shutdown(self):
@@ -88,19 +88,21 @@ class TurtNode(Node):
         print("node sleep?")
 
     def loop(self):
-            
+
         indir = self.handler.get_final_output()
         self.target_linear_velocity = (abs(indir.y) ** LINEAR_CONTROL_EXPONENT) * MAX_VEL_LINEAR
         self.target_angular_velocity = (abs(indir.x) ** ANGULAR_CONTROL_EXPONENT) * MAX_VEL_ANGULAR
 
         if (indir.y > 0): self.target_linear_velocity *= -1
         if (indir.x > 0): self.target_angular_velocity *= -1
-            
+
         self.control_linear_velocity = clamp_accel(self.control_linear_velocity, self.target_linear_velocity, MAX_DELTAV_LINEAR)
         self.control_angular_velocity = clamp_accel(self.control_angular_velocity, self.target_angular_velocity, MAX_DELTAV_ANGULAR)
+        #print("final linear velocity: ", self.control_linear_velocity)
+        #print("final angular velocity: ", self.control_angular_velocity)
+
         self.move(self.control_linear_velocity, self.control_angular_velocity)
 
-        
 
 # this holds all the input data
 class InputHandler:
@@ -148,11 +150,10 @@ def main():
     def tick_callback(dt):
         if not handler.running: pyglet.app.exit()
         else:
-            print("Current Input:", handler.get_final_output())
+            #print("Current Input:", handler.get_final_output())
             handler.status += 1
 
 
-    
     manager.on_connect = on_connect
     manager.on_disconnect = on_disconnect
 
@@ -164,13 +165,12 @@ def main():
     rclpy.init()
     node = TurtNode(handler)
 
-    
+
     def finish_callback():
         node.move(0.0, 0.0)
         node.destroy_node()
         rclpy.shutdown()
         handler.running = False
-        
 
     print("Ctrl-C to quit")
 

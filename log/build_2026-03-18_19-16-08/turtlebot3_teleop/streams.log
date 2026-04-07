@@ -1,0 +1,51 @@
+[2.054s] Invoking command in '/home/rats/turtlebot3_ws/src/turtlebot3/turtlebot3_teleop': PYTHONPATH=/home/rats/turtlebot3_ws/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/turtlebot3_teleop build --build-base /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build install --record /home/rats/turtlebot3_ws/build/turtlebot3_teleop/install.log --single-version-externally-managed install_data
+[2.321s] running egg_info
+[2.322s] creating ../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info
+[2.322s] writing ../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/PKG-INFO
+[2.322s] writing dependency_links to ../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/dependency_links.txt
+[2.323s] writing entry points to ../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/entry_points.txt
+[2.323s] writing requirements to ../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/requires.txt
+[2.323s] writing top-level names to ../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/top_level.txt
+[2.323s] writing manifest file '../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/SOURCES.txt'
+[2.326s] reading manifest file '../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/SOURCES.txt'
+[2.327s] writing manifest file '../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info/SOURCES.txt'
+[2.327s] running build
+[2.327s] running build_py
+[2.327s] creating /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build
+[2.327s] creating /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib
+[2.328s] creating /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop
+[2.328s] copying turtlebot3_teleop/__init__.py -> /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop
+[2.328s] copying turtlebot3_teleop/teleop_keyboard-old.py -> /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop
+[2.328s] copying turtlebot3_teleop/teleop_keyboard.py -> /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop
+[2.328s] creating /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script
+[2.328s] copying turtlebot3_teleop/script/__init__.py -> /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script
+[2.328s] copying turtlebot3_teleop/script/teleop_keyboard.py -> /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script
+[2.328s] copying turtlebot3_teleop/script/teleop_keyboard (copy).py -> /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script
+[2.329s] running install
+[2.329s] running install_lib
+[2.330s] creating /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop
+[2.330s] copying /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/__init__.py -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop
+[2.331s] copying /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/teleop_keyboard-old.py -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop
+[2.331s] copying /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/teleop_keyboard.py -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop
+[2.331s] creating /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/script
+[2.331s] copying /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script/__init__.py -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/script
+[2.331s] copying /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script/teleop_keyboard.py -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/script
+[2.331s] copying /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build/lib/turtlebot3_teleop/script/teleop_keyboard (copy).py -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/script
+[2.332s] byte-compiling /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/__init__.py to __init__.cpython-310.pyc
+[2.332s] byte-compiling /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/teleop_keyboard-old.py to teleop_keyboard-old.cpython-310.pyc
+[2.334s] byte-compiling /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/teleop_keyboard.py to teleop_keyboard.cpython-310.pyc
+[2.335s] byte-compiling /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/script/__init__.py to __init__.cpython-310.pyc
+[2.335s] byte-compiling /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/script/teleop_keyboard.py to teleop_keyboard.cpython-310.pyc
+[2.336s] byte-compiling /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop/script/teleop_keyboard (copy).py to teleop_keyboard (copy).cpython-310.pyc
+[2.338s] running install_data
+[2.338s] creating /home/rats/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index
+[2.338s] creating /home/rats/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index/resource_index
+[2.338s] creating /home/rats/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index/resource_index/packages
+[2.338s] copying resource/turtlebot3_teleop -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/share/ament_index/resource_index/packages
+[2.338s] copying package.xml -> /home/rats/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop
+[2.338s] running install_egg_info
+[2.340s] Copying ../../../build/turtlebot3_teleop/turtlebot3_teleop.egg-info to /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3_teleop-2.3.3-py3.10.egg-info
+[2.341s] running install_scripts
+[2.369s] Installing teleop_keyboard script to /home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/turtlebot3_teleop
+[2.371s] writing list of installed files to '/home/rats/turtlebot3_ws/build/turtlebot3_teleop/install.log'
+[2.431s] Invoked command in '/home/rats/turtlebot3_ws/src/turtlebot3/turtlebot3_teleop' returned '0': PYTHONPATH=/home/rats/turtlebot3_ws/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rats/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/turtlebot3_teleop build --build-base /home/rats/turtlebot3_ws/build/turtlebot3_teleop/build install --record /home/rats/turtlebot3_ws/build/turtlebot3_teleop/install.log --single-version-externally-managed install_data

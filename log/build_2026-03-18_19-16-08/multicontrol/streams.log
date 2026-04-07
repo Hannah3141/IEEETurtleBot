@@ -1,0 +1,38 @@
+[1.998s] Invoking command in '/home/rats/turtlebot3_ws/src/multicontrol': PYTHONPATH=/home/rats/turtlebot3_ws/build/multicontrol/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/multicontrol build --build-base /home/rats/turtlebot3_ws/build/multicontrol/build install --record /home/rats/turtlebot3_ws/build/multicontrol/install.log --single-version-externally-managed install_data
+[2.275s] running egg_info
+[2.275s] creating ../../build/multicontrol/multicontrol.egg-info
+[2.275s] writing ../../build/multicontrol/multicontrol.egg-info/PKG-INFO
+[2.276s] writing dependency_links to ../../build/multicontrol/multicontrol.egg-info/dependency_links.txt
+[2.276s] writing entry points to ../../build/multicontrol/multicontrol.egg-info/entry_points.txt
+[2.276s] writing requirements to ../../build/multicontrol/multicontrol.egg-info/requires.txt
+[2.276s] writing top-level names to ../../build/multicontrol/multicontrol.egg-info/top_level.txt
+[2.276s] writing manifest file '../../build/multicontrol/multicontrol.egg-info/SOURCES.txt'
+[2.278s] reading manifest file '../../build/multicontrol/multicontrol.egg-info/SOURCES.txt'
+[2.278s] adding license file 'LICENSE'
+[2.278s] writing manifest file '../../build/multicontrol/multicontrol.egg-info/SOURCES.txt'
+[2.279s] running build
+[2.279s] running build_py
+[2.279s] creating /home/rats/turtlebot3_ws/build/multicontrol/build
+[2.279s] creating /home/rats/turtlebot3_ws/build/multicontrol/build/lib
+[2.279s] creating /home/rats/turtlebot3_ws/build/multicontrol/build/lib/multicontrol
+[2.279s] copying multicontrol/mynode.py -> /home/rats/turtlebot3_ws/build/multicontrol/build/lib/multicontrol
+[2.279s] copying multicontrol/__init__.py -> /home/rats/turtlebot3_ws/build/multicontrol/build/lib/multicontrol
+[2.280s] running install
+[2.280s] running install_lib
+[2.280s] creating /home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages/multicontrol
+[2.280s] copying /home/rats/turtlebot3_ws/build/multicontrol/build/lib/multicontrol/mynode.py -> /home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages/multicontrol
+[2.280s] copying /home/rats/turtlebot3_ws/build/multicontrol/build/lib/multicontrol/__init__.py -> /home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages/multicontrol
+[2.281s] byte-compiling /home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages/multicontrol/mynode.py to mynode.cpython-310.pyc
+[2.282s] byte-compiling /home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages/multicontrol/__init__.py to __init__.cpython-310.pyc
+[2.283s] running install_data
+[2.283s] creating /home/rats/turtlebot3_ws/install/multicontrol/share/ament_index
+[2.283s] creating /home/rats/turtlebot3_ws/install/multicontrol/share/ament_index/resource_index
+[2.283s] creating /home/rats/turtlebot3_ws/install/multicontrol/share/ament_index/resource_index/packages
+[2.283s] copying resource/multicontrol -> /home/rats/turtlebot3_ws/install/multicontrol/share/ament_index/resource_index/packages
+[2.283s] copying package.xml -> /home/rats/turtlebot3_ws/install/multicontrol/share/multicontrol
+[2.283s] running install_egg_info
+[2.285s] Copying ../../build/multicontrol/multicontrol.egg-info to /home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages/multicontrol-0.0.0-py3.10.egg-info
+[2.286s] running install_scripts
+[2.313s] Installing mynode script to /home/rats/turtlebot3_ws/install/multicontrol/lib/multicontrol
+[2.313s] writing list of installed files to '/home/rats/turtlebot3_ws/build/multicontrol/install.log'
+[2.362s] Invoked command in '/home/rats/turtlebot3_ws/src/multicontrol' returned '0': PYTHONPATH=/home/rats/turtlebot3_ws/build/multicontrol/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rats/turtlebot3_ws/install/multicontrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/multicontrol build --build-base /home/rats/turtlebot3_ws/build/multicontrol/build install --record /home/rats/turtlebot3_ws/build/multicontrol/install.log --single-version-externally-managed install_data

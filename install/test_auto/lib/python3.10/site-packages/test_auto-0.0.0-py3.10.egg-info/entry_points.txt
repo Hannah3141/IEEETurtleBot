@@ -1,4 +1,6 @@
 [console_scripts]
+comp_auto = test_auto.comp_auto:main
 piPub = test_auto.piPub:main
+scan_filter = test_auto.scan_filter:main
 test_auto = test_auto.test_auto:main
 

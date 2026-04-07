@@ -1,0 +1,25 @@
+[1.532s] Invoking command in '/home/rats/turtlebot3_ws/src/turtlebot3/test_auto': PYTHONPATH=/home/rats/turtlebot3_ws/build/test_auto/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rats/turtlebot3_ws/install/test_auto/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/test_auto build --build-base /home/rats/turtlebot3_ws/build/test_auto/build install --record /home/rats/turtlebot3_ws/build/test_auto/install.log --single-version-externally-managed install_data
+[1.838s] running egg_info
+[1.839s] writing ../../../build/test_auto/test_auto.egg-info/PKG-INFO
+[1.840s] writing dependency_links to ../../../build/test_auto/test_auto.egg-info/dependency_links.txt
+[1.840s] writing entry points to ../../../build/test_auto/test_auto.egg-info/entry_points.txt
+[1.840s] writing requirements to ../../../build/test_auto/test_auto.egg-info/requires.txt
+[1.840s] writing top-level names to ../../../build/test_auto/test_auto.egg-info/top_level.txt
+[1.841s] reading manifest file '../../../build/test_auto/test_auto.egg-info/SOURCES.txt'
+[1.841s] adding license file 'LICENSE'
+[1.842s] writing manifest file '../../../build/test_auto/test_auto.egg-info/SOURCES.txt'
+[1.842s] running build
+[1.842s] running build_py
+[1.843s] running install
+[1.843s] running install_lib
+[1.845s] running install_data
+[1.845s] running install_egg_info
+[1.847s] removing '/home/rats/turtlebot3_ws/install/test_auto/lib/python3.10/site-packages/test_auto-0.0.0-py3.10.egg-info' (and everything under it)
+[1.847s] Copying ../../../build/test_auto/test_auto.egg-info to /home/rats/turtlebot3_ws/install/test_auto/lib/python3.10/site-packages/test_auto-0.0.0-py3.10.egg-info
+[1.848s] running install_scripts
+[1.867s] Installing comp_auto script to /home/rats/turtlebot3_ws/install/test_auto/lib/test_auto
+[1.867s] Installing piPub script to /home/rats/turtlebot3_ws/install/test_auto/lib/test_auto
+[1.868s] Installing scan_filter script to /home/rats/turtlebot3_ws/install/test_auto/lib/test_auto
+[1.868s] Installing test_auto script to /home/rats/turtlebot3_ws/install/test_auto/lib/test_auto
+[1.868s] writing list of installed files to '/home/rats/turtlebot3_ws/build/test_auto/install.log'
+[1.893s] Invoked command in '/home/rats/turtlebot3_ws/src/turtlebot3/test_auto' returned '0': PYTHONPATH=/home/rats/turtlebot3_ws/build/test_auto/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rats/turtlebot3_ws/install/test_auto/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/test_auto build --build-base /home/rats/turtlebot3_ws/build/test_auto/build install --record /home/rats/turtlebot3_ws/build/test_auto/install.log --single-version-externally-managed install_data
